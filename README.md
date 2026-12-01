@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm Lahcen Ait bensekkour 👋
 
-<!--
-**aitbensekko/aitbensekko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Mobile & Web App Developer** specializing in fast, conversion-focused booking apps and business automation systems.
 
-Here are some ideas to get you started:
+#### What I Build
+- 📱 **Android & Mobile Web Apps (PWA)** — Clean, fast booking experiences for service businesses
+- 📍 **Real-Time Maps & GPS Pinning** — Instant location selection without back-and-forth messaging
+- 🔔 **Push Notifications & Loyalty Systems** — Automated customer retention & Google Review boosters
+- 💳 **Online Payments & Admin Dashboards** — Stripe integration, order tracking & team dispatch
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Featured Live Demo
+- 🚀 [UAE On-Demand Services Booking Demo](https://uae-services-demo.pages.dev)
+
+#### Connect With Me
+- 💼 [LinkedIn](https://www.linkedin.com/in/lahcen-aitbensekkour-14b41219a/)
+- 📧 Email: aitbensekkour@gmail.com
+- 💬 WhatsApp: [+212 603 588 824](https://wa.me/212603588824)
