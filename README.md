@@ -8,8 +8,8 @@
 - 🔔 **Push Notifications & Loyalty Systems** — Automated customer retention & Google Review boosters
 - 💳 **Online Payments & Admin Dashboards** — Stripe integration, order tracking & team dispatch
 
-#### Featured Live Demo
-- 🚀 [UAE On-Demand Services Booking Demo](https://uae-services-demo.pages.dev)
+#### Published Apps Portfolio
+- 📱 [Google Play Developer Portfolio](https://play.google.com/store/apps/dev?id=6055948007348365061)
 
 #### Connect With Me
 - 💼 [LinkedIn](https://www.linkedin.com/in/lahcen-aitbensekkour-14b41219a/)
